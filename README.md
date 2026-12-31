@@ -140,23 +140,8 @@ An AI-powered student services assistant designed to simplify academic processes
 
 ---
 
-### 🎓 2. Puntland Education Management Information System (EMIS)
 
-A comprehensive education information management initiative designed to support education-sector digital transformation in Puntland.
-
-**Key Areas:**
-- Education data management.
-- School and institutional administration.
-- Student and academic information.
-- Education planning and reporting.
-- Centralized information management.
-- Data-driven decision support.
-
-**Technologies:** Spring Boot, Angular, MySQL, Kubernetes, Docker, REST APIs.
-
----
-
-### 📚 3. PECO — Puntland Education Certificate Online
+### 📚 2. PECO — Puntland Education Certificate Online
 
 A digital platform for managing education examinations, certificates, and related education services.
 
@@ -174,7 +159,7 @@ A digital platform for managing education examinations, certificates, and relate
 
 ---
 
-### ✈️ 4. Bosaso Airport Handling System
+### ✈️ 3. Bosaso Airport Handling System
 
 A digital airport handling management solution designed to support airport operational workflows and aviation-related services.
 
@@ -187,13 +172,13 @@ A digital airport handling management solution designed to support airport opera
 
 ---
 
-### 🛫 5. Civil Aviation Airline Registration & Certification System
+### 🛫 4. Civil Aviation Airline Registration & Certification System
 
 A digital solution designed to support airline registration, certification, and regulatory administration within the civil aviation sector.
 
 ---
 
-### 🏛️ 6. Government Project Management Information System
+### 🏛️ 5. Government Project Management Information System
 
 A digital project management platform supporting government project coordination, monitoring, and reporting.
 
@@ -206,7 +191,7 @@ A digital project management platform supporting government project coordination
 
 ---
 
-### 📋 7. Online Examination System
+### 📋 6. Online Examination System
 
 A web-based examination platform designed to digitize assessment processes.
 
@@ -219,19 +204,19 @@ A web-based examination platform designed to digitize assessment processes.
 
 ---
 
-### 🏢 8. Labour Work Permit Management System
+### 🏢 7. Labour Work Permit Management System
 
 A digital platform supporting labour-related administrative processes and work permit management.
 
 ---
 
-### 📡 9. Power Analyzer & Smart Meter Analytics
+### 📡 8. Power Analyzer & Smart Meter Analytics
 
 A technology solution focused on electrical power monitoring, smart meter data, and analytical reporting.
 
 ---
 
-### 🏘️ 10. SOMSAT Real Estate Platform
+### 🏘️ 9. SOMSAT Real Estate Platform
 
 A digital real estate ecosystem connecting property listings, property owners, and prospective buyers or tenants.
 
@@ -288,22 +273,7 @@ Exploring how LLM-based agents and browser automation can improve access to univ
 
 ---
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ibrahimAwilAli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Ibrahim's GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimAwilAli&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahimAwilAli&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimAwilAli&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
-
----
 
 ## 🌍 Beyond Coding
 
