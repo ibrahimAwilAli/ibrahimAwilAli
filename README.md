@@ -1,19 +1,21 @@
-# 👋 Hi, I'm Ibrahim Cuuke
+<h1 align="center">👋 Hi, I'm Ibrahim Cuuke</h1>
 
-### Software Engineer · AI & Automation Developer · ICT Consultant · Technology Entrepreneur
+<h3 align="center">Software Engineer · AI & Automation Developer · ICT Consultant · Technology Entrepreneur</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=27A3DA&center=true&vCenter=true&width=750&lines=Building+Technology+That+Solves+Real+Problems;Software+Engineer+%7C+AI+%26+Automation;Digital+Transformation+%26+Enterprise+Systems;Turning+Ideas+Into+Scalable+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=27A3DA\&center=true\&vCenter=true\&width=750\&lines=Building+Technology+That+Solves+Real+Problems;Software+Engineer+%7C+AI+%26+Automation;Digital+Transformation+%26+Enterprise+Systems;Turning+Ideas+Into+Scalable+Solutions)" alt="Typing SVG" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=27A3DA&center=true&vCenter=true&width=750&lines=Building+Technology+That+Solves+Real+Problems;Software+Engineer+%7C+AI+%26+Automation;Digital+Transformation+%26+Enterprise+Systems;Turning+Ideas+Into+Scalable+Solutions" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/ibrahimAwilAli](https://github.com/ibrahimAwilAli)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://swiftictsolution.com/](https://swiftictsolution.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/SWIFT%20ICT-Technology%20Solutions-26499C?style=for-the-badge](https://img.shields.io/badge/SWIFT%20ICT-Technology%20Solutions-26499C?style=for-the-badge)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Location-Somalia-27A3DA?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Somalia-27A3DA?style=for-the-badge\&logo=googlemaps\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20Software-F29029?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%26%20Software-F29029?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <a href="https://github.com/ibrahimAwilAli">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://swiftictsolution.com/">
+    <img src="https://img.shields.io/badge/SWIFT%20ICT-Technology%20Solutions-26499C?style=for-the-badge" alt="SWIFT ICT Solutions" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Somalia-27A3DA?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Somalia" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Software-F29029?style=for-the-badge" alt="AI and Software" />
+</p>
 
 ---
 
@@ -44,12 +46,10 @@ I enjoy transforming complex operational requirements into modern, secure, scala
 ### Qassim University — Saudi Arabia
 
 **Master's Degree**
-
 - GPA: **4.92 / 5.00**
 - First Honor
 
 **Bachelor's Degree**
-
 - GPA: **4.67 / 5.00**
 - Second Honor
 
@@ -61,11 +61,15 @@ My academic background in Information Technology has strengthened my knowledge o
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=php,python,java,js,ts,dart,html,css,sql,bash](https://skillicons.dev/icons?i=php,python,java,js,ts,dart,html,css,sql,bash)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,python,java,js,ts,dart,html,css,bash" alt="Programming languages" />
+</p>
 
 ### Frameworks & Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=laravel,django,spring,flutter,bootstrap,tailwind,vue,react,nodejs](https://skillicons.dev/icons?i=laravel,django,spring,flutter,bootstrap,tailwind,vue,react,nodejs)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,django,spring,flutter,bootstrap,tailwind,vue,react,nodejs" alt="Frameworks and development tools" />
+</p>
 
 ### Artificial Intelligence & Automation
 
@@ -81,11 +85,15 @@ My academic background in Information Technology has strengthened my knowledge o
 
 ### Databases & Data Management
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" alt="Database technologies" />
+</p>
 
 ### DevOps, Cloud & Infrastructure
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,git,github,nginx,cloudflare](https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,git,github,nginx,cloudflare)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,git,github,nginx,cloudflare" alt="DevOps and infrastructure technologies" />
+</p>
 
 - Ubuntu Server Administration
 - CloudPanel and VPS Management
@@ -119,7 +127,6 @@ I have contributed to the development of digital platforms and enterprise soluti
 An AI-powered student services assistant designed to simplify academic processes through intelligent agents and browser automation.
 
 **Key Features:**
-
 - AI-powered academic assistance.
 - Integration with university student portals.
 - Automated retrieval of student academic information.
@@ -138,7 +145,6 @@ An AI-powered student services assistant designed to simplify academic processes
 A comprehensive education information management initiative designed to support education-sector digital transformation in Puntland.
 
 **Key Areas:**
-
 - Education data management.
 - School and institutional administration.
 - Student and academic information.
@@ -155,7 +161,6 @@ A comprehensive education information management initiative designed to support 
 A digital platform for managing education examinations, certificates, and related education services.
 
 **Key Features:**
-
 - School, region, and district management.
 - Examination results management.
 - Digital certificate generation.
@@ -174,7 +179,6 @@ A digital platform for managing education examinations, certificates, and relate
 A digital airport handling management solution designed to support airport operational workflows and aviation-related services.
 
 **Key Areas:**
-
 - Airport handling operations.
 - Flight and service coordination.
 - Operational records management.
@@ -194,7 +198,6 @@ A digital solution designed to support airline registration, certification, and 
 A digital project management platform supporting government project coordination, monitoring, and reporting.
 
 **Key Areas:**
-
 - Project registration and tracking.
 - Implementation progress monitoring.
 - Administrative workflows.
@@ -208,7 +211,6 @@ A digital project management platform supporting government project coordination
 A web-based examination platform designed to digitize assessment processes.
 
 **Key Features:**
-
 - Online examinations.
 - Question and examination management.
 - Student assessment.
@@ -243,12 +245,11 @@ A digital real estate ecosystem connecting property listings, property owners, a
 
 **Software Engineering | ICT Consulting | Digital Transformation**
 
-🌐 [https://swiftictsolution.com/](https://swiftictsolution.com/)
+🌐 [swiftictsolution.com](https://swiftictsolution.com/)
 
 I am involved in building and delivering technology solutions through SWIFT ICT Solutions, focusing on software development, enterprise applications, government digital transformation, and ICT infrastructure.
 
 Our work spans:
-
 - Government information systems.
 - Education technology platforms.
 - Enterprise software development.
@@ -289,18 +290,18 @@ Exploring how LLM-based agents and browser automation can improve access to univ
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=ibrahimAwilAli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=ibrahimAwilAli\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimAwilAli&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimAwilAli\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ibrahimAwilAli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Ibrahim's GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimAwilAli&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=ibrahimAwilAli&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ibrahimAwilAli\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahimAwilAli&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ibrahimAwilAli&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ibrahimAwilAli\&theme=tokyo-night\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimAwilAli&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
 
 ---
 
@@ -309,7 +310,6 @@ Exploring how LLM-based agents and browser automation can improve access to univ
 I believe technology is one of the most powerful tools for improving communities and transforming institutions.
 
 My broader interests include:
-
 - Digital transformation in developing countries.
 - Technology-driven public-sector reform.
 - Building sustainable technology ecosystems in Somalia.
@@ -327,25 +327,23 @@ I'm always interested in connecting with software engineers, researchers, techno
 
 Whether it's software engineering, AI research, enterprise solutions, digital transformation, or technology collaboration, let's connect.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/ibrahimAwilAli](https://github.com/ibrahimAwilAli)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://swiftictsolution.com/](https://swiftictsolution.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Website-SWIFT%20ICT-26499C?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-SWIFT%20ICT-26499C?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/ibrahim-awil-98bb34116/](https://www.linkedin.com/in/ibrahim-awil-98bb34116/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:ibraahimicc@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/ibrahimAwilAli">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://swiftictsolution.com/">
+    <img src="https://img.shields.io/badge/Website-SWIFT%20ICT-26499C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SWIFT ICT website" />
+  </a>
+  <a href="https://www.linkedin.com/in/ibrahim-awil-98bb34116/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ibraahimicc@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<b>Building solutions. Empowering people. Transforming technology.\</b>
-\</p>
+<h3 align="center">Building solutions. Empowering people. Transforming technology.</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:26499C,50:27A3DA,100\:F29029&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:26499C,50:27A3DA,100\:F29029\&height=120\&section=footer)" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:26499C,50:27A3DA,100:F29029&height=120&section=footer" alt="Decorative footer banner" />
+</p>
